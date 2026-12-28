@@ -1,0 +1,356 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Admin Theme 1.0.0\n"
+"POT-Creation-Date: 2026-12-28 17:48+0000\n"
+"PO-Revision-Date: 2026-12-28 17:48+0000\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: admin-theme\n"
+
+#. Description of the plugin
+#: admin-theme.php
+msgid "Dark theme for wp-admin and the block editor, with built-in themes, custom themes and a per-user choice: automatic, light or dark."
+msgstr "wp-admin とブロックエディター用のダークテーマ。内蔵テーマとカスタムテーマに加え、ユーザーごとに自動、ライト、ダークを選べます。"
+
+#: admin-theme.php:51
+msgid "Automatic"
+msgstr "自動"
+
+#: admin-theme.php:52
+msgid "Light"
+msgstr "ライト"
+
+#: admin-theme.php:53
+msgid "Dark"
+msgstr "ダーク"
+
+#: admin-theme.php:137
+msgid "Preference not saved"
+msgstr "設定を保存できませんでした"
+
+#. translators: %s: active mode.
+#: admin-theme.php:189
+#, php-format
+msgid "Theme: %s"
+msgstr "テーマ: %s"
+
+#: admin-theme.php:191
+msgid "Change theme: automatic, light, dark"
+msgstr "テーマを切り替え: 自動、ライト、ダーク"
+
+#: admin-theme.php:233
+msgid "Dashboard theme"
+msgstr "ダッシュボードのテーマ"
+
+#: admin-theme.php:236 admin-theme.php:239
+msgid "Theme"
+msgstr "テーマ"
+
+#. translators: %s: name of the active site theme.
+#: admin-theme.php:246
+#, php-format
+msgid "Site theme (currently %s)"
+msgstr "サイトのテーマ (現在は %s)"
+
+#: admin-theme.php:261 admin-theme.php:264
+msgid "Appearance"
+msgstr "外観"
+
+#: admin-theme.php:268
+msgid "Themes color the dark appearance. Automatic follows your operating system setting. With the WordPress default, this choice has no effect."
+msgstr "テーマはダーク表示の色を決めます。「自動」はお使いの OS の設定に従います。WordPress のデフォルトを使用している場合、この選択は反映されません。"
+
+#: colors.php:22
+msgid "Backgrounds"
+msgstr "背景"
+
+#: colors.php:23
+msgid "Page background"
+msgstr "ページの背景"
+
+#: colors.php:24
+msgid "Panels and tables"
+msgstr "パネルと表"
+
+#: colors.php:25
+msgid "Borders"
+msgstr "枠線"
+
+#: colors.php:27
+msgid "Text and links"
+msgstr "テキストとリンク"
+
+#: colors.php:28
+msgid "Main text"
+msgstr "メインテキスト"
+
+#: colors.php:29
+msgid "Descriptions, dates and notes."
+msgstr "説明、日付、メモ。"
+
+#: colors.php:29
+msgid "Secondary text"
+msgstr "補助テキスト"
+
+#: colors.php:30
+msgid "Links and list titles"
+msgstr "リンクと一覧のタイトル"
+
+#: colors.php:31
+msgid "Links on hover"
+msgstr "ホバー時のリンク"
+
+#: colors.php:33
+msgid "Input fields"
+msgstr "入力欄"
+
+#: colors.php:34
+msgid "Field background"
+msgstr "入力欄の背景"
+
+#: colors.php:35
+msgid "Field text"
+msgstr "入力欄のテキスト"
+
+#: colors.php:37
+msgid "WordPress colors"
+msgstr "WordPress の色"
+
+#: colors.php:38
+msgid "Primary buttons"
+msgstr "メインボタン"
+
+#: colors.php:39
+msgid "Menu and toolbar background"
+msgstr "メニューとツールバーの背景"
+
+#: colors.php:40
+msgid "Menu and toolbar text"
+msgstr "メニューとツールバーのテキスト"
+
+#: colors.php:41
+msgid "Active menu item"
+msgstr "選択中のメニュー項目"
+
+#. translators: %s: name of the duplicated theme.
+#: themes-page.php:47
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (コピー)"
+
+#: themes-page.php:79
+msgid "Themes"
+msgstr "テーマ"
+
+#. translators: %s: contrast ratio, for example 4.5.
+#: themes-page.php:107
+#, php-format
+msgid "Contrast %s:1, readable"
+msgstr "コントラスト %s:1、読みやすい"
+
+#. translators: %s: contrast ratio, for example 2.1.
+#: themes-page.php:109
+#, php-format
+msgid "Contrast %s:1, hard to read: at least 4.5 is needed"
+msgstr "コントラスト %s:1、読みにくい: 4.5 以上が必要です"
+
+#: themes-page.php:110
+msgid "Delete this theme? This cannot be undone."
+msgstr "このテーマを削除しますか ? この操作は取り消せません。"
+
+#: themes-page.php:125
+msgid "You are not allowed to edit themes."
+msgstr "テーマを編集する権限がありません。"
+
+#: themes-page.php:162 themes-page.php:278
+msgid "New theme"
+msgstr "新しいテーマ"
+
+#: themes-page.php:264
+msgid "Theme saved."
+msgstr "テーマを保存しました。"
+
+#: themes-page.php:265
+msgid "Theme activated."
+msgstr "テーマを有効化しました。"
+
+#: themes-page.php:266
+msgid "Theme restored to its original colors."
+msgstr "テーマを元の色に戻しました。"
+
+#: themes-page.php:267
+msgid "Theme deleted."
+msgstr "テーマを削除しました。"
+
+#: themes-page.php:268
+msgid "All users now use the active theme."
+msgstr "すべてのユーザーに有効なテーマが適用されるようになりました。"
+
+#: themes-page.php:269
+msgid "Each user can now choose their own theme from their profile."
+msgstr "各ユーザーがプロフィールで自分のテーマを選べるようになりました。"
+
+#: themes-page.php:270
+msgid "This theme no longer exists."
+msgstr "このテーマはもう存在しません。"
+
+#. translators: %s: theme name.
+#: themes-page.php:278
+#, php-format
+msgid "Edit “%s”"
+msgstr "「%s」を編集"
+
+#: themes-page.php:280
+msgid "Admin Theme themes"
+msgstr "Admin Theme のテーマ"
+
+#: themes-page.php:280
+msgid "Create a theme"
+msgstr "テーマを作成"
+
+#: themes-page.php:286
+msgid "You are currently using the light appearance: to see the themes, switch to dark from the toolbar at the top."
+msgstr "現在はライト表示です。テーマを確認するには、上部のツールバーでダークに切り替えてください。"
+
+#: themes-page.php:311
+msgid "The active theme is mandatory: it applies to all users, including administrators."
+msgstr "有効なテーマは必須です。管理者を含むすべてのユーザーに適用されます。"
+
+#: themes-page.php:312
+msgid "The active theme applies to all users who have not chosen one in their profile."
+msgstr "有効なテーマは、プロフィールでテーマを選んでいないすべてのユーザーに適用されます。"
+
+#. translators: %s: theme name.
+#: themes-page.php:316
+#, php-format
+msgid "You are using “%s”, chosen in your profile."
+msgstr "プロフィールで選んだ「%s」を使用しています。"
+
+#: themes-page.php:317
+msgid "Change your choice"
+msgstr "選択を変更"
+
+#: themes-page.php:322
+msgid "Require all users to use the active theme"
+msgstr "すべてのユーザーに有効なテーマの使用を必須にする"
+
+#: themes-page.php:323
+msgid "The theme and appearance choices disappear from the profile and the toolbar. User preferences stay saved and apply again if you turn this option off."
+msgstr "テーマと外観の選択項目がプロフィールとツールバーに表示されなくなります。ユーザーの設定は保存されたまま残り、このオプションをオフにすると再び適用されます。"
+
+#: themes-page.php:324
+msgid "Save option"
+msgstr "オプションを保存"
+
+#: themes-page.php:336
+msgid "Active"
+msgstr "有効"
+
+#: themes-page.php:338
+msgid "Built-in theme"
+msgstr "内蔵テーマ"
+
+#: themes-page.php:338
+msgid "Built-in theme, modified"
+msgstr "内蔵テーマ (変更あり)"
+
+#: themes-page.php:338
+msgid "Custom theme"
+msgstr "カスタムテーマ"
+
+#: themes-page.php:338
+msgid "The original dashboard, unchanged"
+msgstr "変更を加えていない元のダッシュボード"
+
+#: themes-page.php:344
+msgid "Activate"
+msgstr "有効化"
+
+#. translators: %s: theme name.
+#: themes-page.php:344
+#, php-format
+msgid "Activate %s"
+msgstr "%s を有効化"
+
+#: themes-page.php:353
+msgid "Edit"
+msgstr "編集"
+
+#. translators: %s: theme name.
+#: themes-page.php:353
+#, php-format
+msgid "Edit %s"
+msgstr "%s を編集"
+
+#: themes-page.php:354
+msgid "Duplicate"
+msgstr "複製"
+
+#. translators: %s: theme name.
+#: themes-page.php:354
+#, php-format
+msgid "Duplicate %s"
+msgstr "%s を複製"
+
+#: themes-page.php:357
+msgid "Delete"
+msgstr "削除"
+
+#: themes-page.php:357
+msgid "Restore original"
+msgstr "元に戻す"
+
+#: themes-page.php:377
+msgid "Back to all themes"
+msgstr "すべてのテーマに戻る"
+
+#: themes-page.php:378
+msgid "This page already shows the colors of the theme you are editing. The rest of the dashboard changes only when you save, for those who use this theme."
+msgstr "このページには、編集中のテーマの色がすでに反映されています。ダッシュボードの他の部分は、保存したときに、このテーマを使用しているユーザーに対してのみ変わります。"
+
+#: themes-page.php:383
+msgid "Theme name"
+msgstr "テーマ名"
+
+#: themes-page.php:404
+msgid "If empty, it follows the color scheme chosen in the profile."
+msgstr "空欄の場合は、プロフィールで選んだ配色に従います。"
+
+#: themes-page.php:412
+msgid "Save"
+msgstr "保存"
+
+#: themes-page.php:414
+msgid "Save and activate"
+msgstr "保存して有効化"
+
+#: themes.php:37
+msgid "Graphite"
+msgstr "グラファイト"
+
+#: themes.php:41
+msgid "Night"
+msgstr "ナイト"
+
+#: themes.php:59
+msgid "Forest"
+msgstr "フォレスト"
+
+#: themes.php:77
+msgid "Espresso"
+msgstr "エスプレッソ"
+
+#: themes.php:95
+msgid "High contrast"
+msgstr "ハイコントラスト"
+
+#: themes.php:173
+msgid "WordPress default"
+msgstr "WordPress のデフォルト"
+
+#: themes.php:337
+msgid "My colors"
+msgstr "マイカラー"

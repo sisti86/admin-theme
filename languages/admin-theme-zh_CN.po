@@ -1,0 +1,356 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Admin Theme 1.0.0\n"
+"POT-Creation-Date: 2026-12-28 17:48+0000\n"
+"PO-Revision-Date: 2026-12-28 17:48+0000\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: admin-theme\n"
+
+#. Description of the plugin
+#: admin-theme.php
+msgid "Dark theme for wp-admin and the block editor, with built-in themes, custom themes and a per-user choice: automatic, light or dark."
+msgstr "适用于 wp-admin 和区块编辑器的深色主题，提供内置主题和自定义主题，每位用户均可选择：自动、浅色或深色。"
+
+#: admin-theme.php:51
+msgid "Automatic"
+msgstr "自动"
+
+#: admin-theme.php:52
+msgid "Light"
+msgstr "浅色"
+
+#: admin-theme.php:53
+msgid "Dark"
+msgstr "深色"
+
+#: admin-theme.php:137
+msgid "Preference not saved"
+msgstr "偏好设置未保存"
+
+#. translators: %s: active mode.
+#: admin-theme.php:189
+#, php-format
+msgid "Theme: %s"
+msgstr "主题：%s"
+
+#: admin-theme.php:191
+msgid "Change theme: automatic, light, dark"
+msgstr "切换主题：自动、浅色、深色"
+
+#: admin-theme.php:233
+msgid "Dashboard theme"
+msgstr "仪表盘主题"
+
+#: admin-theme.php:236 admin-theme.php:239
+msgid "Theme"
+msgstr "主题"
+
+#. translators: %s: name of the active site theme.
+#: admin-theme.php:246
+#, php-format
+msgid "Site theme (currently %s)"
+msgstr "站点主题（当前为%s）"
+
+#: admin-theme.php:261 admin-theme.php:264
+msgid "Appearance"
+msgstr "外观"
+
+#: admin-theme.php:268
+msgid "Themes color the dark appearance. Automatic follows your operating system setting. With the WordPress default, this choice has no effect."
+msgstr "主题用于设置深色外观的颜色。“自动”会跟随操作系统的设置。使用 WordPress 默认主题时，此选项无效。"
+
+#: colors.php:22
+msgid "Backgrounds"
+msgstr "背景"
+
+#: colors.php:23
+msgid "Page background"
+msgstr "页面背景"
+
+#: colors.php:24
+msgid "Panels and tables"
+msgstr "面板和表格"
+
+#: colors.php:25
+msgid "Borders"
+msgstr "边框"
+
+#: colors.php:27
+msgid "Text and links"
+msgstr "文本和链接"
+
+#: colors.php:28
+msgid "Main text"
+msgstr "主要文本"
+
+#: colors.php:29
+msgid "Descriptions, dates and notes."
+msgstr "描述、日期和备注。"
+
+#: colors.php:29
+msgid "Secondary text"
+msgstr "次要文本"
+
+#: colors.php:30
+msgid "Links and list titles"
+msgstr "链接和列表标题"
+
+#: colors.php:31
+msgid "Links on hover"
+msgstr "悬停时的链接"
+
+#: colors.php:33
+msgid "Input fields"
+msgstr "输入字段"
+
+#: colors.php:34
+msgid "Field background"
+msgstr "字段背景"
+
+#: colors.php:35
+msgid "Field text"
+msgstr "字段文本"
+
+#: colors.php:37
+msgid "WordPress colors"
+msgstr "WordPress 颜色"
+
+#: colors.php:38
+msgid "Primary buttons"
+msgstr "主要按钮"
+
+#: colors.php:39
+msgid "Menu and toolbar background"
+msgstr "菜单和工具栏背景"
+
+#: colors.php:40
+msgid "Menu and toolbar text"
+msgstr "菜单和工具栏文本"
+
+#: colors.php:41
+msgid "Active menu item"
+msgstr "当前菜单项"
+
+#. translators: %s: name of the duplicated theme.
+#: themes-page.php:47
+#, php-format
+msgid "%s (copy)"
+msgstr "%s（副本）"
+
+#: themes-page.php:79
+msgid "Themes"
+msgstr "主题"
+
+#. translators: %s: contrast ratio, for example 4.5.
+#: themes-page.php:107
+#, php-format
+msgid "Contrast %s:1, readable"
+msgstr "对比度 %s:1，易于阅读"
+
+#. translators: %s: contrast ratio, for example 2.1.
+#: themes-page.php:109
+#, php-format
+msgid "Contrast %s:1, hard to read: at least 4.5 is needed"
+msgstr "对比度 %s:1，不易阅读：至少需要 4.5"
+
+#: themes-page.php:110
+msgid "Delete this theme? This cannot be undone."
+msgstr "要删除此主题吗？此操作无法撤销。"
+
+#: themes-page.php:125
+msgid "You are not allowed to edit themes."
+msgstr "您没有编辑主题的权限。"
+
+#: themes-page.php:162 themes-page.php:278
+msgid "New theme"
+msgstr "新主题"
+
+#: themes-page.php:264
+msgid "Theme saved."
+msgstr "主题已保存。"
+
+#: themes-page.php:265
+msgid "Theme activated."
+msgstr "主题已启用。"
+
+#: themes-page.php:266
+msgid "Theme restored to its original colors."
+msgstr "主题已恢复为原始颜色。"
+
+#: themes-page.php:267
+msgid "Theme deleted."
+msgstr "主题已删除。"
+
+#: themes-page.php:268
+msgid "All users now use the active theme."
+msgstr "现在所有用户都使用当前启用的主题。"
+
+#: themes-page.php:269
+msgid "Each user can now choose their own theme from their profile."
+msgstr "现在每位用户都可以在个人资料中选择自己的主题。"
+
+#: themes-page.php:270
+msgid "This theme no longer exists."
+msgstr "此主题已不存在。"
+
+#. translators: %s: theme name.
+#: themes-page.php:278
+#, php-format
+msgid "Edit “%s”"
+msgstr "编辑“%s”"
+
+#: themes-page.php:280
+msgid "Admin Theme themes"
+msgstr "Admin Theme 主题"
+
+#: themes-page.php:280
+msgid "Create a theme"
+msgstr "创建主题"
+
+#: themes-page.php:286
+msgid "You are currently using the light appearance: to see the themes, switch to dark from the toolbar at the top."
+msgstr "您当前使用的是浅色外观：要查看主题，请在顶部工具栏中切换为深色。"
+
+#: themes-page.php:311
+msgid "The active theme is mandatory: it applies to all users, including administrators."
+msgstr "当前启用的主题为强制主题：适用于包括管理员在内的所有用户。"
+
+#: themes-page.php:312
+msgid "The active theme applies to all users who have not chosen one in their profile."
+msgstr "当前启用的主题适用于所有未在个人资料中选择主题的用户。"
+
+#. translators: %s: theme name.
+#: themes-page.php:316
+#, php-format
+msgid "You are using “%s”, chosen in your profile."
+msgstr "您正在使用在个人资料中选择的“%s”。"
+
+#: themes-page.php:317
+msgid "Change your choice"
+msgstr "更改您的选择"
+
+#: themes-page.php:322
+msgid "Require all users to use the active theme"
+msgstr "要求所有用户使用当前启用的主题"
+
+#: themes-page.php:323
+msgid "The theme and appearance choices disappear from the profile and the toolbar. User preferences stay saved and apply again if you turn this option off."
+msgstr "主题和外观选项将从个人资料和工具栏中消失。用户的偏好设置会保留，关闭此选项后将重新生效。"
+
+#: themes-page.php:324
+msgid "Save option"
+msgstr "保存选项"
+
+#: themes-page.php:336
+msgid "Active"
+msgstr "已启用"
+
+#: themes-page.php:338
+msgid "Built-in theme"
+msgstr "内置主题"
+
+#: themes-page.php:338
+msgid "Built-in theme, modified"
+msgstr "内置主题，已修改"
+
+#: themes-page.php:338
+msgid "Custom theme"
+msgstr "自定义主题"
+
+#: themes-page.php:338
+msgid "The original dashboard, unchanged"
+msgstr "原始仪表盘，未作更改"
+
+#: themes-page.php:344
+msgid "Activate"
+msgstr "启用"
+
+#. translators: %s: theme name.
+#: themes-page.php:344
+#, php-format
+msgid "Activate %s"
+msgstr "启用 %s"
+
+#: themes-page.php:353
+msgid "Edit"
+msgstr "编辑"
+
+#. translators: %s: theme name.
+#: themes-page.php:353
+#, php-format
+msgid "Edit %s"
+msgstr "编辑 %s"
+
+#: themes-page.php:354
+msgid "Duplicate"
+msgstr "复制"
+
+#. translators: %s: theme name.
+#: themes-page.php:354
+#, php-format
+msgid "Duplicate %s"
+msgstr "复制 %s"
+
+#: themes-page.php:357
+msgid "Delete"
+msgstr "删除"
+
+#: themes-page.php:357
+msgid "Restore original"
+msgstr "恢复原始设置"
+
+#: themes-page.php:377
+msgid "Back to all themes"
+msgstr "返回所有主题"
+
+#: themes-page.php:378
+msgid "This page already shows the colors of the theme you are editing. The rest of the dashboard changes only when you save, for those who use this theme."
+msgstr "此页面已显示您正在编辑的主题的颜色。仪表盘的其他部分只有在保存后才会更改，且仅对使用此主题的用户生效。"
+
+#: themes-page.php:383
+msgid "Theme name"
+msgstr "主题名称"
+
+#: themes-page.php:404
+msgid "If empty, it follows the color scheme chosen in the profile."
+msgstr "如果留空，则使用个人资料中选择的配色方案。"
+
+#: themes-page.php:412
+msgid "Save"
+msgstr "保存"
+
+#: themes-page.php:414
+msgid "Save and activate"
+msgstr "保存并启用"
+
+#: themes.php:37
+msgid "Graphite"
+msgstr "石墨"
+
+#: themes.php:41
+msgid "Night"
+msgstr "夜晚"
+
+#: themes.php:59
+msgid "Forest"
+msgstr "森林"
+
+#: themes.php:77
+msgid "Espresso"
+msgstr "浓缩咖啡"
+
+#: themes.php:95
+msgid "High contrast"
+msgstr "高对比度"
+
+#: themes.php:173
+msgid "WordPress default"
+msgstr "WordPress 默认"
+
+#: themes.php:337
+msgid "My colors"
+msgstr "我的颜色"

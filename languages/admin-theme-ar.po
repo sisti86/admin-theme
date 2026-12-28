@@ -1,0 +1,356 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Admin Theme 1.0.0\n"
+"POT-Creation-Date: 2026-12-28 17:48+0000\n"
+"PO-Revision-Date: 2026-12-28 17:48+0000\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: admin-theme\n"
+
+#. Description of the plugin
+#: admin-theme.php
+msgid "Dark theme for wp-admin and the block editor, with built-in themes, custom themes and a per-user choice: automatic, light or dark."
+msgstr "قالب داكن للوحة wp-admin ومحرر المكوّنات، مع قوالب مدمجة وقوالب مخصصة واختيار لكل مستخدم: تلقائي أو فاتح أو داكن."
+
+#: admin-theme.php:51
+msgid "Automatic"
+msgstr "تلقائي"
+
+#: admin-theme.php:52
+msgid "Light"
+msgstr "فاتح"
+
+#: admin-theme.php:53
+msgid "Dark"
+msgstr "داكن"
+
+#: admin-theme.php:137
+msgid "Preference not saved"
+msgstr "لم يُحفظ التفضيل"
+
+#. translators: %s: active mode.
+#: admin-theme.php:189
+#, php-format
+msgid "Theme: %s"
+msgstr "القالب: %s"
+
+#: admin-theme.php:191
+msgid "Change theme: automatic, light, dark"
+msgstr "تغيير القالب: تلقائي، فاتح، داكن"
+
+#: admin-theme.php:233
+msgid "Dashboard theme"
+msgstr "قالب لوحة التحكم"
+
+#: admin-theme.php:236 admin-theme.php:239
+msgid "Theme"
+msgstr "القالب"
+
+#. translators: %s: name of the active site theme.
+#: admin-theme.php:246
+#, php-format
+msgid "Site theme (currently %s)"
+msgstr "قالب الموقع (حاليًا %s)"
+
+#: admin-theme.php:261 admin-theme.php:264
+msgid "Appearance"
+msgstr "المظهر"
+
+#: admin-theme.php:268
+msgid "Themes color the dark appearance. Automatic follows your operating system setting. With the WordPress default, this choice has no effect."
+msgstr "تحدد القوالب ألوان المظهر الداكن. يتبع الخيار التلقائي إعداد نظام التشغيل لديك. مع قالب ووردبريس الافتراضي لا يكون لهذا الخيار أي تأثير."
+
+#: colors.php:22
+msgid "Backgrounds"
+msgstr "الخلفيات"
+
+#: colors.php:23
+msgid "Page background"
+msgstr "خلفية الصفحة"
+
+#: colors.php:24
+msgid "Panels and tables"
+msgstr "اللوحات والجداول"
+
+#: colors.php:25
+msgid "Borders"
+msgstr "الحدود"
+
+#: colors.php:27
+msgid "Text and links"
+msgstr "النصوص والروابط"
+
+#: colors.php:28
+msgid "Main text"
+msgstr "النص الأساسي"
+
+#: colors.php:29
+msgid "Descriptions, dates and notes."
+msgstr "الأوصاف والتواريخ والملاحظات."
+
+#: colors.php:29
+msgid "Secondary text"
+msgstr "النص الثانوي"
+
+#: colors.php:30
+msgid "Links and list titles"
+msgstr "الروابط وعناوين القوائم"
+
+#: colors.php:31
+msgid "Links on hover"
+msgstr "الروابط عند تمرير المؤشر"
+
+#: colors.php:33
+msgid "Input fields"
+msgstr "حقول الإدخال"
+
+#: colors.php:34
+msgid "Field background"
+msgstr "خلفية الحقول"
+
+#: colors.php:35
+msgid "Field text"
+msgstr "نص الحقول"
+
+#: colors.php:37
+msgid "WordPress colors"
+msgstr "ألوان ووردبريس"
+
+#: colors.php:38
+msgid "Primary buttons"
+msgstr "الأزرار الأساسية"
+
+#: colors.php:39
+msgid "Menu and toolbar background"
+msgstr "خلفية القائمة وشريط الأدوات"
+
+#: colors.php:40
+msgid "Menu and toolbar text"
+msgstr "نص القائمة وشريط الأدوات"
+
+#: colors.php:41
+msgid "Active menu item"
+msgstr "عنصر القائمة النشط"
+
+#. translators: %s: name of the duplicated theme.
+#: themes-page.php:47
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (نسخة)"
+
+#: themes-page.php:79
+msgid "Themes"
+msgstr "القوالب"
+
+#. translators: %s: contrast ratio, for example 4.5.
+#: themes-page.php:107
+#, php-format
+msgid "Contrast %s:1, readable"
+msgstr "التباين %s:1، سهل القراءة"
+
+#. translators: %s: contrast ratio, for example 2.1.
+#: themes-page.php:109
+#, php-format
+msgid "Contrast %s:1, hard to read: at least 4.5 is needed"
+msgstr "التباين %s:1، صعب القراءة: يلزم 4.5 على الأقل"
+
+#: themes-page.php:110
+msgid "Delete this theme? This cannot be undone."
+msgstr "هل تريد حذف هذا القالب؟ لا يمكن التراجع عن ذلك."
+
+#: themes-page.php:125
+msgid "You are not allowed to edit themes."
+msgstr "ليست لديك صلاحية تحرير القوالب."
+
+#: themes-page.php:162 themes-page.php:278
+msgid "New theme"
+msgstr "قالب جديد"
+
+#: themes-page.php:264
+msgid "Theme saved."
+msgstr "تم حفظ القالب."
+
+#: themes-page.php:265
+msgid "Theme activated."
+msgstr "تم تفعيل القالب."
+
+#: themes-page.php:266
+msgid "Theme restored to its original colors."
+msgstr "تمت استعادة الألوان الأصلية للقالب."
+
+#: themes-page.php:267
+msgid "Theme deleted."
+msgstr "تم حذف القالب."
+
+#: themes-page.php:268
+msgid "All users now use the active theme."
+msgstr "يستخدم جميع المستخدمين الآن القالب النشط."
+
+#: themes-page.php:269
+msgid "Each user can now choose their own theme from their profile."
+msgstr "يمكن لكل مستخدم الآن اختيار قالبه من ملفه الشخصي."
+
+#: themes-page.php:270
+msgid "This theme no longer exists."
+msgstr "لم يعد هذا القالب موجودًا."
+
+#. translators: %s: theme name.
+#: themes-page.php:278
+#, php-format
+msgid "Edit “%s”"
+msgstr "تحرير «%s»"
+
+#: themes-page.php:280
+msgid "Admin Theme themes"
+msgstr "قوالب Admin Theme"
+
+#: themes-page.php:280
+msgid "Create a theme"
+msgstr "إنشاء قالب"
+
+#: themes-page.php:286
+msgid "You are currently using the light appearance: to see the themes, switch to dark from the toolbar at the top."
+msgstr "أنت تستخدم حاليًا المظهر الفاتح: لمشاهدة القوالب، انتقل إلى المظهر الداكن من شريط الأدوات في الأعلى."
+
+#: themes-page.php:311
+msgid "The active theme is mandatory: it applies to all users, including administrators."
+msgstr "القالب النشط إلزامي: ينطبق على جميع المستخدمين، بمن فيهم المديرون."
+
+#: themes-page.php:312
+msgid "The active theme applies to all users who have not chosen one in their profile."
+msgstr "ينطبق القالب النشط على جميع المستخدمين الذين لم يختاروا قالبًا في ملفهم الشخصي."
+
+#. translators: %s: theme name.
+#: themes-page.php:316
+#, php-format
+msgid "You are using “%s”, chosen in your profile."
+msgstr "أنت تستخدم «%s» الذي اخترته في ملفك الشخصي."
+
+#: themes-page.php:317
+msgid "Change your choice"
+msgstr "تغيير اختيارك"
+
+#: themes-page.php:322
+msgid "Require all users to use the active theme"
+msgstr "إلزام جميع المستخدمين باستخدام القالب النشط"
+
+#: themes-page.php:323
+msgid "The theme and appearance choices disappear from the profile and the toolbar. User preferences stay saved and apply again if you turn this option off."
+msgstr "يختفي خيارا القالب والمظهر من الملف الشخصي وشريط الأدوات. تبقى تفضيلات المستخدمين محفوظة وتُطبَّق من جديد إذا أوقفت هذا الخيار."
+
+#: themes-page.php:324
+msgid "Save option"
+msgstr "حفظ الخيار"
+
+#: themes-page.php:336
+msgid "Active"
+msgstr "نشط"
+
+#: themes-page.php:338
+msgid "Built-in theme"
+msgstr "قالب مدمج"
+
+#: themes-page.php:338
+msgid "Built-in theme, modified"
+msgstr "قالب مدمج، معدّل"
+
+#: themes-page.php:338
+msgid "Custom theme"
+msgstr "قالب مخصص"
+
+#: themes-page.php:338
+msgid "The original dashboard, unchanged"
+msgstr "لوحة التحكم الأصلية دون تغيير"
+
+#: themes-page.php:344
+msgid "Activate"
+msgstr "تفعيل"
+
+#. translators: %s: theme name.
+#: themes-page.php:344
+#, php-format
+msgid "Activate %s"
+msgstr "تفعيل %s"
+
+#: themes-page.php:353
+msgid "Edit"
+msgstr "تحرير"
+
+#. translators: %s: theme name.
+#: themes-page.php:353
+#, php-format
+msgid "Edit %s"
+msgstr "تحرير %s"
+
+#: themes-page.php:354
+msgid "Duplicate"
+msgstr "تكرار"
+
+#. translators: %s: theme name.
+#: themes-page.php:354
+#, php-format
+msgid "Duplicate %s"
+msgstr "تكرار %s"
+
+#: themes-page.php:357
+msgid "Delete"
+msgstr "حذف"
+
+#: themes-page.php:357
+msgid "Restore original"
+msgstr "استعادة الأصل"
+
+#: themes-page.php:377
+msgid "Back to all themes"
+msgstr "العودة إلى جميع القوالب"
+
+#: themes-page.php:378
+msgid "This page already shows the colors of the theme you are editing. The rest of the dashboard changes only when you save, for those who use this theme."
+msgstr "تعرض هذه الصفحة بالفعل ألوان القالب الذي تحرره. أما بقية لوحة التحكم فلا تتغير إلا عند الحفظ، ولمن يستخدمون هذا القالب فقط."
+
+#: themes-page.php:383
+msgid "Theme name"
+msgstr "اسم القالب"
+
+#: themes-page.php:404
+msgid "If empty, it follows the color scheme chosen in the profile."
+msgstr "إذا تُرك فارغًا، يُستخدم نظام الألوان المختار في الملف الشخصي."
+
+#: themes-page.php:412
+msgid "Save"
+msgstr "حفظ"
+
+#: themes-page.php:414
+msgid "Save and activate"
+msgstr "حفظ وتفعيل"
+
+#: themes.php:37
+msgid "Graphite"
+msgstr "غرافيت"
+
+#: themes.php:41
+msgid "Night"
+msgstr "ليل"
+
+#: themes.php:59
+msgid "Forest"
+msgstr "غابة"
+
+#: themes.php:77
+msgid "Espresso"
+msgstr "إسبريسو"
+
+#: themes.php:95
+msgid "High contrast"
+msgstr "تباين عالٍ"
+
+#: themes.php:173
+msgid "WordPress default"
+msgstr "افتراضي ووردبريس"
+
+#: themes.php:337
+msgid "My colors"
+msgstr "ألواني"

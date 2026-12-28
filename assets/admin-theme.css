@@ -1,0 +1,148 @@
+/*
+ * Default palette and manual adjustments. The colors chosen in Settings > Admin Theme
+ * replace these variables, which the files in build/ use everywhere.
+ */
+html.adk-dark {
+  color-scheme: dark;
+  --adk-canvas: #17191c;
+  --adk-surface: #212429;
+  --adk-border: #3d424a;
+  --adk-text: #e4e6e9;
+  --adk-muted: #a9afb9;
+  --adk-field-bg: var(--adk-surface);
+  --adk-field-text: var(--adk-text);
+  background: var(--adk-canvas);
+}
+
+/* Accent color of the chosen scheme, lightened to be readable as text. */
+html.adk-dark body {
+  --adk-link: color-mix(in oklab, var(--wp-admin-theme-color, #3858e9) 48%, white);
+  --adk-link-hover: color-mix(in oklab, var(--adk-link) 35%, white);
+  /* Derived: they follow the chosen colors automatically. */
+  --adk-raised: color-mix(in srgb, var(--adk-surface) 95%, var(--adk-text));
+  --adk-raised-2: color-mix(in srgb, var(--adk-surface) 87%, var(--adk-text));
+  --adk-border-strong: color-mix(in srgb, var(--adk-border) 60%, var(--adk-text));
+  --adk-faint: color-mix(in srgb, var(--adk-muted) 85%, var(--adk-surface));
+  background-color: var(--adk-canvas);
+  color: var(--adk-text);
+}
+
+/* Editor component variables. */
+html.adk-dark body,
+html.adk-dark body [style*="--wpds-color"] {
+  --wp-components-color-background: var(--adk-surface) !important;
+  --wp-components-color-foreground: var(--adk-text) !important;
+  --wp-components-color-foreground-inverted: var(--adk-canvas) !important;
+  --wp-components-color-gray-100: var(--adk-raised) !important;
+  --wp-components-color-gray-200: var(--adk-border) !important;
+  --wp-components-color-gray-300: var(--adk-border) !important;
+  --wp-components-color-gray-400: var(--adk-raised-2) !important;
+  --wp-components-color-gray-600: var(--adk-border-strong) !important;
+  --wp-components-color-gray-700: var(--adk-muted) !important;
+  --wp-components-color-gray-800: var(--adk-text) !important;
+}
+
+/* Solid neutral buttons: light on dark. */
+html.adk-dark,
+html.adk-dark [style*="--wpds-color"] {
+  --wpds-color-background-interactive-neutral-strong: var(--adk-text) !important;
+  --wpds-color-background-interactive-neutral-strong-active: #fff !important;
+  --wpds-color-foreground-interactive-neutral-strong: var(--adk-canvas) !important;
+  --wpds-color-foreground-interactive-neutral-strong-active: var(--adk-canvas) !important;
+  --wpds-color-background-thumb-neutral: var(--adk-text) !important;
+}
+
+/* Select arrow (in core it is an embedded dark gray SVG). */
+html.adk-dark .wp-core-ui select {
+  background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M5 6l5 5 5-5 2 1-7 7-7-7 2-1z' fill='%23a9afb9'/%3E%3C/svg%3E");
+}
+
+html.adk-dark ::placeholder {
+  color: var(--adk-faint);
+}
+
+/* "About WordPress" page, which defines its own variables. */
+html.adk-dark .about__container {
+  --text: var(--adk-text);
+  --subtle-background: var(--adk-raised);
+  --nav-background: var(--adk-surface);
+  --nav-color: var(--adk-text);
+  --nav-current: var(--adk-link);
+  --accent-1: var(--adk-link);
+}
+
+/* The header illustration stays light: the title must stay dark. */
+html.adk-dark .about-php .about__header,
+html.adk-dark.about-php .about__header {
+  --text: #1e1e1e;
+}
+
+/* Text fields. */
+html.adk-dark body :is(textarea, select, input:not([type="checkbox"], [type="radio"], [type="button"], [type="submit"], [type="reset"], [type="range"], [type="color"], [type="file"])):not(:disabled, [readonly]) {
+  background-color: var(--adk-field-bg);
+  color: var(--adk-field-text);
+}
+
+/* The rules below apply only if the color has been chosen in the settings. */
+html.adk-dark body.adk-has-accent,
+html.adk-dark body.adk-has-accent [style*="--wpds-color"] {
+  --wp-admin-theme-color: var(--adk-accent) !important;
+  --wp-admin-theme-color--rgb: var(--adk-accent-rgb) !important;
+  --wp-admin-theme-color-darker-10: color-mix(in srgb, var(--adk-accent) 88%, black) !important;
+  --wp-admin-theme-color-darker-20: color-mix(in srgb, var(--adk-accent) 76%, black) !important;
+  --wp-components-color-accent: var(--adk-accent) !important;
+  --wp-components-color-accent-inverted: var(--adk-on-accent) !important;
+}
+
+html.adk-dark body.adk-has-accent,
+html.adk-dark body.adk-has-accent [style*="--wpds-color"] {
+  --wpds-color-background-interactive-brand-strong: var(--adk-accent) !important;
+  --wpds-color-background-interactive-brand-strong-active: var(--wp-admin-theme-color-darker-10) !important;
+  --wpds-color-foreground-interactive-brand-strong: var(--adk-on-accent) !important;
+  --wpds-color-foreground-interactive-brand-strong-active: var(--adk-on-accent) !important;
+  --wpds-color-stroke-focus: var(--adk-link) !important;
+}
+
+html.adk-dark body.adk-has-accent.wp-core-ui .button-primary:not(:disabled, .disabled, [aria-disabled="true"]) {
+  color: var(--adk-on-accent);
+}
+
+html.adk-dark body.adk-has-menu_bg :is(#adminmenu, #adminmenuback, #adminmenuwrap, #wpadminbar) {
+  background: var(--adk-menu-bg);
+}
+
+html.adk-dark body.adk-has-menu_bg :is(#adminmenu .wp-submenu, #adminmenu .wp-has-current-submenu .wp-submenu, #wpadminbar .ab-sub-wrapper, #wpadminbar .quicklinks .menupop ul.ab-sub-secondary) {
+  background: color-mix(in srgb, var(--adk-menu-bg) 82%, black);
+}
+
+html.adk-dark body.adk-has-menu_text :is(#adminmenu a, #adminmenu div.wp-menu-image, #adminmenu .wp-submenu a, #adminmenu .wp-has-current-submenu .wp-submenu a, #collapse-button, #wpadminbar, #wpadminbar .ab-item, #wpadminbar a.ab-item, #wpadminbar .ab-icon) {
+  color: var(--adk-menu-text);
+}
+
+html.adk-dark body.adk-has-menu_active :is(#adminmenu li.current a.menu-top, #adminmenu li.wp-has-current-submenu a.wp-has-current-submenu, #adminmenu a.menu-top:hover, #adminmenu li.opensub > a.menu-top, #adminmenu li.menu-top:hover) {
+  background-color: var(--adk-menu-active);
+}
+
+html.adk-dark body.adk-has-menu_active :is(#adminmenu li.current a.menu-top, #adminmenu a.wp-has-current-submenu, #adminmenu a.menu-top:hover, #adminmenu li.opensub > a.menu-top, #adminmenu li.menu-top:hover > a, #adminmenu a.menu-top:hover div.wp-menu-image, #adminmenu li.current div.wp-menu-image, #adminmenu a.wp-has-current-submenu div.wp-menu-image) {
+  color: var(--adk-on-menu-active);
+}
+
+/* Settings page. */
+.adk-contrast {
+  display: block;
+  margin-top: 4px;
+}
+
+.adk-contrast.is-low {
+  color: #b32d2e;
+  font-weight: 600;
+}
+
+html.adk-dark .adk-contrast.is-low {
+  color: hsl(0 85% 74%);
+}
+
+/* Disabled primary button in the editor: dimmed text, still consistent with the chosen color. */
+html.adk-dark body.adk-has-accent .components-button.is-primary:is(:disabled, [aria-disabled="true"]) {
+  color: color-mix(in srgb, var(--adk-on-accent) 65%, transparent);
+}

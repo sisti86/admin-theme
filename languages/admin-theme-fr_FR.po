@@ -1,0 +1,356 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Admin Theme 1.0.0\n"
+"POT-Creation-Date: 2026-12-28 17:48+0000\n"
+"PO-Revision-Date: 2026-12-28 17:48+0000\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: admin-theme\n"
+
+#. Description of the plugin
+#: admin-theme.php
+msgid "Dark theme for wp-admin and the block editor, with built-in themes, custom themes and a per-user choice: automatic, light or dark."
+msgstr "Thème sombre pour wp-admin et l’éditeur de blocs, avec des thèmes intégrés, des thèmes personnalisés et un choix par utilisateur : automatique, clair ou sombre."
+
+#: admin-theme.php:51
+msgid "Automatic"
+msgstr "Automatique"
+
+#: admin-theme.php:52
+msgid "Light"
+msgstr "Clair"
+
+#: admin-theme.php:53
+msgid "Dark"
+msgstr "Sombre"
+
+#: admin-theme.php:137
+msgid "Preference not saved"
+msgstr "Préférence non enregistrée"
+
+#. translators: %s: active mode.
+#: admin-theme.php:189
+#, php-format
+msgid "Theme: %s"
+msgstr "Thème : %s"
+
+#: admin-theme.php:191
+msgid "Change theme: automatic, light, dark"
+msgstr "Changer de thème : automatique, clair, sombre"
+
+#: admin-theme.php:233
+msgid "Dashboard theme"
+msgstr "Thème du tableau de bord"
+
+#: admin-theme.php:236 admin-theme.php:239
+msgid "Theme"
+msgstr "Thème"
+
+#. translators: %s: name of the active site theme.
+#: admin-theme.php:246
+#, php-format
+msgid "Site theme (currently %s)"
+msgstr "Thème du site (actuellement %s)"
+
+#: admin-theme.php:261 admin-theme.php:264
+msgid "Appearance"
+msgstr "Apparence"
+
+#: admin-theme.php:268
+msgid "Themes color the dark appearance. Automatic follows your operating system setting. With the WordPress default, this choice has no effect."
+msgstr "Les thèmes colorent l’apparence sombre. Automatique suit le réglage de votre système d’exploitation. Avec le thème par défaut de WordPress, ce choix n’a aucun effet."
+
+#: colors.php:22
+msgid "Backgrounds"
+msgstr "Arrière-plans"
+
+#: colors.php:23
+msgid "Page background"
+msgstr "Arrière-plan de la page"
+
+#: colors.php:24
+msgid "Panels and tables"
+msgstr "Panneaux et tableaux"
+
+#: colors.php:25
+msgid "Borders"
+msgstr "Bordures"
+
+#: colors.php:27
+msgid "Text and links"
+msgstr "Textes et liens"
+
+#: colors.php:28
+msgid "Main text"
+msgstr "Texte principal"
+
+#: colors.php:29
+msgid "Descriptions, dates and notes."
+msgstr "Descriptions, dates et notes."
+
+#: colors.php:29
+msgid "Secondary text"
+msgstr "Texte secondaire"
+
+#: colors.php:30
+msgid "Links and list titles"
+msgstr "Liens et titres des listes"
+
+#: colors.php:31
+msgid "Links on hover"
+msgstr "Liens au survol"
+
+#: colors.php:33
+msgid "Input fields"
+msgstr "Champs de saisie"
+
+#: colors.php:34
+msgid "Field background"
+msgstr "Arrière-plan des champs"
+
+#: colors.php:35
+msgid "Field text"
+msgstr "Texte des champs"
+
+#: colors.php:37
+msgid "WordPress colors"
+msgstr "Couleurs de WordPress"
+
+#: colors.php:38
+msgid "Primary buttons"
+msgstr "Boutons principaux"
+
+#: colors.php:39
+msgid "Menu and toolbar background"
+msgstr "Arrière-plan du menu et de la barre d’outils"
+
+#: colors.php:40
+msgid "Menu and toolbar text"
+msgstr "Texte du menu et de la barre d’outils"
+
+#: colors.php:41
+msgid "Active menu item"
+msgstr "Élément de menu actif"
+
+#. translators: %s: name of the duplicated theme.
+#: themes-page.php:47
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (copie)"
+
+#: themes-page.php:79
+msgid "Themes"
+msgstr "Thèmes"
+
+#. translators: %s: contrast ratio, for example 4.5.
+#: themes-page.php:107
+#, php-format
+msgid "Contrast %s:1, readable"
+msgstr "Contraste %s:1, lisible"
+
+#. translators: %s: contrast ratio, for example 2.1.
+#: themes-page.php:109
+#, php-format
+msgid "Contrast %s:1, hard to read: at least 4.5 is needed"
+msgstr "Contraste %s:1, peu lisible : il faut au moins 4.5"
+
+#: themes-page.php:110
+msgid "Delete this theme? This cannot be undone."
+msgstr "Supprimer ce thème ? Cette action est irréversible."
+
+#: themes-page.php:125
+msgid "You are not allowed to edit themes."
+msgstr "Vous n’avez pas l’autorisation de modifier les thèmes."
+
+#: themes-page.php:162 themes-page.php:278
+msgid "New theme"
+msgstr "Nouveau thème"
+
+#: themes-page.php:264
+msgid "Theme saved."
+msgstr "Thème enregistré."
+
+#: themes-page.php:265
+msgid "Theme activated."
+msgstr "Thème activé."
+
+#: themes-page.php:266
+msgid "Theme restored to its original colors."
+msgstr "Les couleurs d’origine du thème ont été rétablies."
+
+#: themes-page.php:267
+msgid "Theme deleted."
+msgstr "Thème supprimé."
+
+#: themes-page.php:268
+msgid "All users now use the active theme."
+msgstr "Tous les utilisateurs utilisent désormais le thème actif."
+
+#: themes-page.php:269
+msgid "Each user can now choose their own theme from their profile."
+msgstr "Chaque utilisateur peut désormais choisir son thème depuis son profil."
+
+#: themes-page.php:270
+msgid "This theme no longer exists."
+msgstr "Ce thème n’existe plus."
+
+#. translators: %s: theme name.
+#: themes-page.php:278
+#, php-format
+msgid "Edit “%s”"
+msgstr "Modifier « %s »"
+
+#: themes-page.php:280
+msgid "Admin Theme themes"
+msgstr "Thèmes d’Admin Theme"
+
+#: themes-page.php:280
+msgid "Create a theme"
+msgstr "Créer un thème"
+
+#: themes-page.php:286
+msgid "You are currently using the light appearance: to see the themes, switch to dark from the toolbar at the top."
+msgstr "Vous utilisez actuellement l’apparence claire : pour voir les thèmes, passez à l’apparence sombre depuis la barre d’outils en haut."
+
+#: themes-page.php:311
+msgid "The active theme is mandatory: it applies to all users, including administrators."
+msgstr "Le thème actif est obligatoire : il s’applique à tous les utilisateurs, administrateurs compris."
+
+#: themes-page.php:312
+msgid "The active theme applies to all users who have not chosen one in their profile."
+msgstr "Le thème actif s’applique à tous les utilisateurs qui n’en ont pas choisi un dans leur profil."
+
+#. translators: %s: theme name.
+#: themes-page.php:316
+#, php-format
+msgid "You are using “%s”, chosen in your profile."
+msgstr "Vous utilisez « %s », choisi dans votre profil."
+
+#: themes-page.php:317
+msgid "Change your choice"
+msgstr "Modifier votre choix"
+
+#: themes-page.php:322
+msgid "Require all users to use the active theme"
+msgstr "Imposer le thème actif à tous les utilisateurs"
+
+#: themes-page.php:323
+msgid "The theme and appearance choices disappear from the profile and the toolbar. User preferences stay saved and apply again if you turn this option off."
+msgstr "Le choix du thème et de l’apparence disparaît du profil et de la barre d’outils. Les préférences des utilisateurs restent enregistrées et s’appliquent à nouveau si vous désactivez cette option."
+
+#: themes-page.php:324
+msgid "Save option"
+msgstr "Enregistrer l’option"
+
+#: themes-page.php:336
+msgid "Active"
+msgstr "Actif"
+
+#: themes-page.php:338
+msgid "Built-in theme"
+msgstr "Thème intégré"
+
+#: themes-page.php:338
+msgid "Built-in theme, modified"
+msgstr "Thème intégré, modifié"
+
+#: themes-page.php:338
+msgid "Custom theme"
+msgstr "Thème personnalisé"
+
+#: themes-page.php:338
+msgid "The original dashboard, unchanged"
+msgstr "Le tableau de bord d’origine, sans modification"
+
+#: themes-page.php:344
+msgid "Activate"
+msgstr "Activer"
+
+#. translators: %s: theme name.
+#: themes-page.php:344
+#, php-format
+msgid "Activate %s"
+msgstr "Activer %s"
+
+#: themes-page.php:353
+msgid "Edit"
+msgstr "Modifier"
+
+#. translators: %s: theme name.
+#: themes-page.php:353
+#, php-format
+msgid "Edit %s"
+msgstr "Modifier %s"
+
+#: themes-page.php:354
+msgid "Duplicate"
+msgstr "Dupliquer"
+
+#. translators: %s: theme name.
+#: themes-page.php:354
+#, php-format
+msgid "Duplicate %s"
+msgstr "Dupliquer %s"
+
+#: themes-page.php:357
+msgid "Delete"
+msgstr "Supprimer"
+
+#: themes-page.php:357
+msgid "Restore original"
+msgstr "Rétablir l’original"
+
+#: themes-page.php:377
+msgid "Back to all themes"
+msgstr "Retour à tous les thèmes"
+
+#: themes-page.php:378
+msgid "This page already shows the colors of the theme you are editing. The rest of the dashboard changes only when you save, for those who use this theme."
+msgstr "Cette page affiche déjà les couleurs du thème que vous modifiez. Le reste du tableau de bord ne change qu’à l’enregistrement, pour ceux qui utilisent ce thème."
+
+#: themes-page.php:383
+msgid "Theme name"
+msgstr "Nom du thème"
+
+#: themes-page.php:404
+msgid "If empty, it follows the color scheme chosen in the profile."
+msgstr "Si ce champ est vide, la couleur suit le jeu de couleurs choisi dans le profil."
+
+#: themes-page.php:412
+msgid "Save"
+msgstr "Enregistrer"
+
+#: themes-page.php:414
+msgid "Save and activate"
+msgstr "Enregistrer et activer"
+
+#: themes.php:37
+msgid "Graphite"
+msgstr "Graphite"
+
+#: themes.php:41
+msgid "Night"
+msgstr "Nuit"
+
+#: themes.php:59
+msgid "Forest"
+msgstr "Forêt"
+
+#: themes.php:77
+msgid "Espresso"
+msgstr "Expresso"
+
+#: themes.php:95
+msgid "High contrast"
+msgstr "Contraste élevé"
+
+#: themes.php:173
+msgid "WordPress default"
+msgstr "WordPress par défaut"
+
+#: themes.php:337
+msgid "My colors"
+msgstr "Mes couleurs"
